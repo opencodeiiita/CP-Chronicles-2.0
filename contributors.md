@@ -50,6 +50,7 @@ Add your details below in the exact format shown in the example comment before o
 | Atharv Bhatia | atharvb-code | IIIT Allahabad |
 | Vivek Sharma | vynx02007 | IIIT Allahabad|
 | Praveen Lohar | iec2026041-dot | IIIT Allahabad |  
+| Srujan Arya | SrujanAryaKatari | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
