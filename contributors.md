@@ -1,4 +1,4 @@
-﻿# Contributors
+# Contributors
 
 Add your details below in the exact format shown in the example comment before opening your first Pull Request.
 
@@ -67,5 +67,17 @@ Add your details below in the exact format shown in the example comment before o
 | Parv Arhatia | parvarh26 | Chandigarh University |
 | Jay katariya | winbycode-git | IIIT Allahabad|
 | Lakshita Kumari | kumarilakshita | KIIT University |
+| Pratibha Khatri | partyybhaa | IIIT Kota |
+| Harsh Mishra | i-HarshMishra | BIT |
+| Vyom Vyas | VyomVyas4765 | KJ Somaiya Institute of Technology |
+| Yash Agarwal | YashAG17 | LNM Institute of Information Technology |
+| Mohit Lamba | Mohitt17 | IIIT Allahabad |
+| Pottabathini Vithesh | PVithesh | Kommuri Pratap Reddy Institute of Technology |
+| Pratham Jotangiya | pratham-cps | IIIT Allahabad |
+| Vishvendra singh | vishvendrasingh-maker | IIIT Allahabad |
+| Yug Patni | yugpatni2612-bit | IIIT Allahabad |
+| Prakhar Gupta | prakhar81980 | IIIT Allahabad |
+| Yug Singh | yugkartik007 | MNNIT Allahabad |
+| Shivansh Singh | 0x-code-ss | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
