@@ -1,12 +1,5 @@
-// Approach:
-// Build a BFS ordering from root 1 and evaluate subtrees bottom-up.
-// Each leaf starts with interval [a[u], a[u]]. For an internal node u, its children's
-// leaf-label intervals must form contiguous, non-overlapping ranges when sorted and must
-// match a cyclic rotation of the original child order (because child order can only be rotated
-// or preserved consistently at u). Propagate [min_l, max_r] upward and verify dp[1] == [1, k].
-//
-// Time Complexity: O(n log n) per test case (sorting child intervals)
-// Space Complexity: O(n)
+// Approach: bottom-up BFS check that child intervals are contiguous and match a cyclic rotation.
+// Time: O(n log n), Space: O(n)
 
 #include <bits/stdc++.h>
 using namespace std;
