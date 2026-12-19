@@ -1,11 +1,5 @@
-// Approach:
-// Process nodes bottom-up from n down to 2 (since parent p_i < i in the rooted tree).
-// Maintain the largest (h[p]) and second largest (h2[p]) child subtree heights at each node p.
-// Each node contributes 1 guild of depth 0, and every depth d <= h2[i] that appears in at least
-// two child subtrees merges into an additional distinct guild, so total = n + sum(h2[i]).
-//
-// Time Complexity: O(n) per test case
-// Space Complexity: O(n)
+// Approach: bottom-up pass tracking top-2 child heights h[p], h2[p]; answer = n + sum(h2[i]).
+// Time: O(n), Space: O(n)
 
 #include <bits/stdc++.h>
 using namespace std;
