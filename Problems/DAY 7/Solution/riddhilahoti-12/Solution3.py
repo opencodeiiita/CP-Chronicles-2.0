@@ -1,64 +1,76 @@
-
-import heapq
-
 # Approach:
-# Work backwards from array b to array a.
-# Split the largest number x into x//2 and (x+1)//2.
-# If the largest number in b matches the largest number
-# in a, remove both.
-# If the largest number in b is smaller than the largest
-# number in a, the transformation is impossible.
+# 1. Work backwards from array b to array a by reversing the merging operation.
+# 2. Sort array a in ascending order so its largest remaining element is at the end.
+# 3. Convert array b into a max-heap using negative values.
+# 4. Repeatedly extract the largest element x from b and compare it with
+#    the largest remaining element of a.
+# 5. If x == top_a, match the elements and remove the element from a.
+# 6. If x < top_a, the transformation is impossible, so mark the answer "No".
+# 7. If x > top_a, split x into floor(x/2) and ceil(x/2), then push
+#    both elements back into the heap.
+# 8. Stop if the heap contains more elements than the remaining elements
+#    in a, because no valid matching is possible.
+# 9. If both arrays are completely matched, output "Yes"; otherwise, output "No".
+#
+# Time Complexity: O(n log n) per test case.
+# Space Complexity: O(n) per test case.
 
-t = int(input())
 
-for _ in range(t):
-    n, m = map(int, input().split())
+import sys
+from heapq import heapify, heappop, heappush
 
-    a = list(map(int, input().split()))
-    b = list(map(int, input().split()))
 
-    # Python heapq is a min-heap.
-    # Negative values allow us to simulate a max-heap.
-    heap_a = [-x for x in a]
-    heap_b = [-x for x in b]
+def solve():
+    data = iter(map(int, sys.stdin.buffer.read().split()))
+    t = next(data)
+    results = []
 
-    heapq.heapify(heap_a)
-    heapq.heapify(heap_b)
+    for _ in range(t):
+        n = next(data)
+        m = next(data)
 
-    possible = True
+        a = [next(data) for _ in range(n)]
+        b = [-next(data) for _ in range(m)]
 
-    while heap_b:
-        if not heap_a:
+        if m > n:
+            results.append("No")
+            continue
+
+        a.sort()
+        heapify(b)
+
+        remaining = n
+        possible = True
+
+        while b:
+            if len(b) > remaining:
+                possible = False
+                break
+
+            x = -heappop(b)
+            top_a = a[remaining - 1]
+
+            if x == top_a:
+                remaining -= 1
+            elif x < top_a:
+                possible = False
+                break
+            else:
+                half = x // 2
+                heappush(b, -half)
+                heappush(b, -(x - half))
+
+        if remaining != 0:
             possible = False
-            break
 
-        largest_b = -heap_b[0]
-        largest_a = -heap_a[0]
+        results.append("Yes" if possible else "No")
 
-        if largest_b < largest_a:
-            possible = False
-            break
-
-        elif largest_b == largest_a:
-            heapq.heappop(heap_a)
-            heapq.heappop(heap_b)
-
-        else:
-            heapq.heappop(heap_b)
-
-            x = largest_b
-
-            left = x // 2
-            right = (x + 1) // 2
-
-            heapq.heappush(heap_b, -left)
-            heapq.heappush(heap_b, -right)
-
-    if heap_a:
-        possible = False
-
-    print("Yes" if possible else "No")
+    sys.stdout.write("\n".join(results))
 
 
-# Time Complexity: O((n + m) log(n + m)).
-# Space Complexity: O(n + m).
+if __name__ == "__main__":
+    solve()
+
+
+# Time Complexity: O(n log n) per test case.
+# Space Complexity: O(n).
