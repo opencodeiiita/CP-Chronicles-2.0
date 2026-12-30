@@ -19,6 +19,7 @@ January Phase Contributors
 | Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
 | Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
 | Lakshana Devi M. | lakshanadevi70 | St. Joseph's Institute of Technology|
+| Orlando Ezequiel Salazar Cruz | Ezequie1Sc | Instituto Tecnológico Superior de Calkiní, Campeche (ITESCAM), Mexico |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
