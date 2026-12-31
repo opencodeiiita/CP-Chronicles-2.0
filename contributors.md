@@ -22,6 +22,7 @@ January Phase Contributors
 | Siddhesh Gawade | SiddheshCodes4554 | Ajeenkya DY Patil University |
 | Arnav Sharma | arnav3367103-jpg | IIIT Allahabad |
 | Aritra Maji | aristra-byte | IIIT Allahabad |
+| Kartikey Patel | Kartikey12840 | Dr AKTU Lucknow |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
