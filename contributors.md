@@ -26,6 +26,7 @@ January Phase Contributors
 | Arnav Sharma | arnav3367103-jpg | IIIT Allahabad |
 | Aritra Maji | aristra-byte | IIIT Allahabad |
 | Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
+| Tanish Kumar Agarwal | Tanish-kumar-Agarwal | JECRC University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
