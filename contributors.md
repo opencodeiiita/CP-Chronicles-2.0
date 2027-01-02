@@ -26,6 +26,7 @@ January Phase Contributors
 | Arnav Sharma | arnav3367103-jpg | IIIT Allahabad |
 | Aritra Maji | aristra-byte | IIIT Allahabad |
 | Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
+| Yash Agarwal | yashuagarwal786 | Swami Keshvanand Institute of Technology, Management and Gramothan |
 | Arpit Kumar Ranjan | Arpit3005 | National Institute of Technology Andhra Pradesh |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
 | Karan Nayal | kiyansh13karan | Graphic Era Hill University |
