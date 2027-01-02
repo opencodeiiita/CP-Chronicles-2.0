@@ -27,7 +27,11 @@ January Phase Contributors
 | Aritra Maji | aristra-byte | IIIT Allahabad |
 | Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
 | Yash Agarwal | yashuagarwal786 | Swami Keshvanand Institute of Technology, Management and Gramothan |
+| Arpit Kumar Ranjan | Arpit3005 | National Institute of Technology Andhra Pradesh |
+| Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
+| Karan Nayal | kiyansh13karan | Graphic Era Hill University |
 <!-- ADD ABOVE THIS -->
+| Abhinav Nair | Ohyesabhi28 | Amrita Vishwa Vidyapeetham |
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
 --------------------------------------------------------------------------------------------------------------
@@ -116,6 +120,7 @@ December Phase Contributors
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
 | Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
+| Abhay Shanker Manas | Abhay-3287 | Chandigarh University  |
 | Samruddhi Bhingardeve | bhingardevesamruddhi-svg | IIITDM Jabalpur |
 | Shreya Rishishwar | shreyagitctrl | IIIT Allahabad |
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
@@ -123,6 +128,7 @@ December Phase Contributors
 | Sameer | s4meer-dev | KLH University |
 | Subham Kundu | SK-boolean | TMSL |
 | Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
+
 
 
 <!-- ADD ABOVE THIS -->
