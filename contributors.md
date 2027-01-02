@@ -29,6 +29,7 @@ January Phase Contributors
 | Arpit Kumar Ranjan | Arpit3005 | National Institute of Technology Andhra Pradesh |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
 | Karan Nayal | kiyansh13karan | Graphic Era Hill University |
+| Amrit Joshi | Amrit1604 | Chitkara University |
 <!-- ADD ABOVE THIS -->
 | Abhinav Nair | Ohyesabhi28 | Amrita Vishwa Vidyapeetham |
 <!-- example | Your Name | your-github-username | Your College Name | -->
