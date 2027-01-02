@@ -127,6 +127,8 @@ December Phase Contributors
 | Sameer | s4meer-dev | KLH University |
 | Subham Kundu | SK-boolean | TMSL |
 | Pravin G | PRAVIN-952006 | SSN College of Engineering, Chennai |
+| Amrit Joshi | Amrit1604 | Chitkara University |
+
 
 
 
