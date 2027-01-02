@@ -19,6 +19,7 @@ January Phase Contributors
 | Sanvi Sanjeev Chavan | sanvichavan115-png | Universal AI University |
 | Paritosh Kushwaha | kparitosh07 | Ajay Kumar Garg Engineering College Ghaziabad |
 | Lakshana Devi M. | lakshanadevi70 | St. Joseph's Institute of Technology|
+| Shobhit Aditya | shobhitaditya1-hash | IIIT Allahabad |
 | Gautam Kumar Maurya | gkm563 | United Institute of Technology, Prayagraj |
 | Lahari | Lahari-kotyan | Sahyadri College of Engineering & Management |
 | Jay katariya | winbycode-git | IIIT Allahabad |
